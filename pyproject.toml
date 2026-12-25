@@ -19,10 +19,10 @@ requires-python = ">=3.14"
 license = "MIT"
 dependencies = [
     "ipykernel==7.4.0",
-    "jupyterlab==4.6.5",
+    "jupyterlab==4.7.0",
     "matplotlib==3.11.2",
     "openpyxl==3.1.5",
-    "pandas==3.1.1",
+    "pandas==3.1.2",
     "pyarrow==26.0.1",
     "python-dotenv==1.2.4",
     "requests==2.34.2",
