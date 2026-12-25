@@ -8,4 +8,4 @@
 coverage==7.18.0
 nbformat==5.11.1
 reuse==6.3.0
-ruff==0.17.7
+ruff==0.17.8
