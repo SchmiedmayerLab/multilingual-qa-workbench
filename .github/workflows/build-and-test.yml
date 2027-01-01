@@ -67,7 +67,7 @@ jobs:
 
       - name: Upload coverage
         if: matrix.python-version == '3.15'
-        uses: codecov/codecov-action@v7.1.1
+        uses: codecov/codecov-action@v7.2.0
         with:
           files: coverage.xml
           fail_ci_if_error: true
